@@ -1,22 +1,19 @@
 import { test, expect } from '@playwright/test';
 import xlsx from 'xlsx';
-// -------- Excel Read --------
 const workbook = xlsx.readFile('./tests/Data/RestdAllState.xlsx');
 const sheet = workbook.Sheets[workbook.SheetNames[0]];
 const data = xlsx.utils.sheet_to_json(sheet);
 test('Excel data based automation', async ({ page }) => {
-  // -------- Login (once) --------
   await page.goto('https://www.landydev.com/#/auth/login');
   await page.waitForLoadState('networkidle');
   await page.getByRole('textbox', { name: 'Email' }).fill('sengeni@stepladdersolutions.com');
   await page.getByRole('textbox', { name: 'Password' }).fill('Test@123');
   await page.getByRole('button', { name: 'Login' }).click();
-  // -------- Loop through Excel rows --------
+
   for (let i = 40; i < data.length; i++) {
     const row = data[i];
     console.log(`Starting row ${i + 1} RiskId: ${row.RiskId}`);
     try {
-      // Go to starting page for each row
       await page.goto('https://www.landydev.com/#/pages/riskPolicySearch');
       await page.waitForLoadState('networkidle');
       await page.getByRole('button', { name: '   New Application' }).click();
