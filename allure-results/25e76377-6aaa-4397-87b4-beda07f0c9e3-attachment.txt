@@ -1,0 +1,54 @@
+:x: FAILED ROW 41 | RiskId: undefined locator.selectOption: Target page, context or browser has been closed
+Call log:
+  - waiting for locator('select[name="typeOfFirmReId"]')
+    - locator resolved to <select id="typeOfFirmReId" name="typeOfFirmReId" _ngcontent-rmf-c298="" class="form-control ng-untouched ng-pristine ng-valid">…</select>
+  - attempting select option action
+
+    at C:\FreshAutomation\tests\RESTDALLLOB.spec.js:47:59 {
+  Symbol(step): {
+    location: {
+      file: 'C:\\FreshAutomation\\tests\\RESTDALLLOB.spec.js',
+      line: 47,
+      column: 59
+    },
+    category: 'pw:api',
+    title: `Select option locator('select[name="typeOfFirmReId"]')`,
+    apiName: 'locator.selectOption',
+    params: {
+      selector: 'select[name="typeOfFirmReId"]',
+      options: [Array],
+      strict: true,
+      timeout: 0
+    },
+    group: undefined,
+    stepId: 'pw:api@65',
+    boxedStack: undefined,
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [TestInfoImpl],
+      _stepId: 'pw:api@65',
+      _title: `Select option locator('select[name="typeOfFirmReId"]')`,
+      _parentStep: undefined,
+      skip: [Function (anonymous)]
+    },
+    complete: [Function: complete],
+    endWallTime: 1768220769972,
+    error: {
+      message: 'Error: locator.selectOption: Target page, context or browser has been closed\n' +
+        'Call log:\n' +
+        `\x1B[2m  - waiting for locator('select[name="typeOfFirmReId"]')\x1B[22m\n` +
+        '\x1B[2m    - locator resolved to <select id="typeOfFirmReId" name="typeOfFirmReId" _ngcontent-rmf-c298="" class="form-control ng-untouched ng-pristine ng-valid">…</select>\x1B[22m\n' +
+        '\x1B[2m  - attempting select option action\x1B[22m\n',
+      stack: 'Error: locator.selectOption: Target page, context or browser has been closed\n' +
+        'Call log:\n' +
+        `\x1B[2m  - waiting for locator('select[name="typeOfFirmReId"]')\x1B[22m\n` +
+        '\x1B[2m    - locator resolved to <select id="typeOfFirmReId" name="typeOfFirmReId" _ngcontent-rmf-c298="" class="form-control ng-untouched ng-pristine ng-valid">…</select>\x1B[22m\n' +
+        '\x1B[2m  - attempting select option action\x1B[22m\n' +
+        '\n' +
+        '    at C:\\FreshAutomation\\tests\\RESTDALLLOB.spec.js:47:59',
+      cause: undefined
+    }
+  }
+}

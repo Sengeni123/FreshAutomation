@@ -1,0 +1,43 @@
+:x: FAILED ROW 4 | RiskId: undefined locator.click: Target page, context or browser has been closed
+Call log:
+  - waiting for getByText('CEOL')
+
+    at C:\FreshAutomation\tests\RESTDALLLOB.spec.js:66:53 {
+  Symbol(step): {
+    location: {
+      file: 'C:\\FreshAutomation\\tests\\RESTDALLLOB.spec.js',
+      line: 66,
+      column: 53
+    },
+    category: 'pw:api',
+    title: "Click getByText('CEOL')",
+    apiName: 'locator.click',
+    params: { selector: 'internal:text="CEOL"i', strict: true, timeout: 0 },
+    group: undefined,
+    stepId: 'pw:api@83',
+    boxedStack: undefined,
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [TestInfoImpl],
+      _stepId: 'pw:api@83',
+      _title: "Click getByText('CEOL')",
+      _parentStep: undefined,
+      skip: [Function (anonymous)]
+    },
+    complete: [Function: complete],
+    endWallTime: 1767956408540,
+    error: {
+      message: 'Error: locator.click: Target page, context or browser has been closed\n' +
+        'Call log:\n' +
+        "\x1B[2m  - waiting for getByText('CEOL')\x1B[22m\n",
+      stack: 'Error: locator.click: Target page, context or browser has been closed\n' +
+        'Call log:\n' +
+        "\x1B[2m  - waiting for getByText('CEOL')\x1B[22m\n" +
+        '\n' +
+        '    at C:\\FreshAutomation\\tests\\RESTDALLLOB.spec.js:66:53',
+      cause: undefined
+    }
+  }
+}

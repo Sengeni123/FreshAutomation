@@ -1,0 +1,20 @@
+ FAILED ROW 48 | RiskId: undefined Error: ENOENT: no such file or directory, stat 'C:\FreshAutomation\file:\C:\Users\vpmgo\Downloads\ENDO_828197.pd'
+    at Object.stat (node:internal/fs/promises:1040:18)
+    at resolvePathsAndDirectoryForInputFiles (C:\FreshAutomation\node_modules\playwright-core\lib\client\elementHandle.js:213:18)
+    at convertInputFiles (C:\FreshAutomation\node_modules\playwright-core\lib\client\elementHandle.js:232:42)
+    at Frame.setInputFiles (C:\FreshAutomation\node_modules\playwright-core\lib\client\frame.js:348:23)
+    at Locator.setInputFiles (C:\FreshAutomation\node_modules\playwright-core\lib\client\locator.js:265:12)
+    at C:\FreshAutomation\tests\NCRESTD.spec.js:80:13
+    at C:\FreshAutomation\node_modules\playwright\lib\worker\workerMain.js:322:9
+    at C:\FreshAutomation\node_modules\playwright\lib\worker\testInfo.js:311:11
+    at TimeoutManager.withRunnable (C:\FreshAutomation\node_modules\playwright\lib\worker\timeoutManager.js:67:14)
+    at TestInfoImpl._runWithTimeout (C:\FreshAutomation\node_modules\playwright\lib\worker\testInfo.js:309:7)
+    at C:\FreshAutomation\node_modules\playwright\lib\worker\workerMain.js:320:7
+    at WorkerMain._runTest (C:\FreshAutomation\node_modules\playwright\lib\worker\workerMain.js:295:5)
+    at WorkerMain.runTestGroup (C:\FreshAutomation\node_modules\playwright\lib\worker\workerMain.js:199:11)
+    at process.<anonymous> (C:\FreshAutomation\node_modules\playwright\lib\common\process.js:65:22) {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'stat',
+  path: 'C:\\FreshAutomation\\file:\\C:\\Users\\vpmgo\\Downloads\\ENDO_828197.pd'
+}

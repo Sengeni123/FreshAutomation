@@ -1,0 +1,465 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e5]:
+  - generic [ref=e7]:
+    - navigation [ref=e9]:
+      - generic [ref=e10]:
+        - generic [ref=e12]:
+          - link [ref=e13] [cursor=pointer]:
+            - /url: "#"
+            - img [ref=e15]
+          - img "Landy Logo" [ref=e24]
+        - generic [ref=e26]:
+          - generic "Finance Calculator" [ref=e28] [cursor=pointer]: 
+          - generic "State-wise Rate Edition" [ref=e30] [cursor=pointer]: 
+          - link [ref=e32] [cursor=pointer]:
+            - /url: "#"
+            - img [ref=e34]
+          - generic [ref=e40]: Underwriter
+          - generic [ref=e43] [cursor=pointer]:
+            - generic [ref=e44]: S
+            - generic [ref=e46]: Sengeni
+    - generic [ref=e47]:
+      - list [ref=e52]:
+        - listitem [ref=e53]:
+          - link "Underwriting" [ref=e54] [cursor=pointer]:
+            - /url: /#/pages/riskPolicySearch
+            - img [ref=e56]
+            - generic: Underwriting
+        - listitem [ref=e63]:
+          - link "Producer" [ref=e64] [cursor=pointer]:
+            - /url: /#/pages/producerDetails
+            - img [ref=e66]
+            - generic: Producer
+        - listitem [ref=e73]:
+          - link "Reports" [ref=e74] [cursor=pointer]:
+            - /url: "#"
+            - img [ref=e76]
+            - generic: Reports
+            - img [ref=e82]
+          - list:
+            - listitem [ref=e87]:
+              - link "Claims" [ref=e88] [cursor=pointer]:
+                - /url: /#/pages/claims
+                - generic: Claims
+            - listitem [ref=e89]:
+              - link "Renewal Solicitation" [ref=e90] [cursor=pointer]:
+                - /url: /#/pages/renewalSolicitationTab/RenewalSolicitation
+                - generic: Renewal Solicitation
+            - listitem [ref=e91]:
+              - link "Payment Follow-Up" [ref=e92] [cursor=pointer]:
+                - /url: /#/pages/paymentFollowUps/PAYMENT FOLLOW-UP
+                - generic: Payment Follow-Up
+            - listitem [ref=e93]:
+              - link "Monthly Underwriter" [ref=e94] [cursor=pointer]:
+                - /url: /#/pages/underwriterReportsGrid
+                - generic: Monthly Underwriter
+            - listitem [ref=e95]:
+              - link "Generated" [ref=e96] [cursor=pointer]:
+                - /url: /#/pages/monthlyReports
+                - generic: Generated
+        - listitem [ref=e97]:
+          - link "Accounting" [ref=e98] [cursor=pointer]:
+            - /url: "#"
+            - img [ref=e100]
+            - generic: Accounting
+            - img [ref=e108]
+          - list:
+            - listitem [ref=e113]:
+              - link "Post Payment" [ref=e114] [cursor=pointer]:
+                - /url: /#/pages/postPayment/POST PAYMENT
+                - generic: Post Payment
+            - listitem [ref=e115]:
+              - link "Policy Queued" [ref=e116] [cursor=pointer]:
+                - /url: /#/pages/policyQueued
+                - generic: Policy Queued
+            - listitem [ref=e117]:
+              - link "Booking" [ref=e118] [cursor=pointer]:
+                - /url: /#/pages/bookingTab/Booking
+                - generic: Booking
+            - listitem [ref=e119]:
+              - link "Deposit" [ref=e120] [cursor=pointer]:
+                - /url: /#/pages/depositTab/Deposit
+                - generic: Deposit
+            - listitem [ref=e121]:
+              - link "Account Current" [ref=e122] [cursor=pointer]:
+                - /url: /#/pages/accountCurrentInvoices
+                - generic: Account Current
+            - listitem [ref=e123]:
+              - link "Non Account Current" [ref=e124] [cursor=pointer]:
+                - /url: /#/pages/nacBatchDetails
+                - generic: Non Account Current
+            - listitem [ref=e125]:
+              - link "Finance Account" [ref=e126] [cursor=pointer]:
+                - /url: /#/pages/financeAccount/financeAccount
+                - generic: Finance Account
+            - listitem [ref=e127]:
+              - link "Direct Bill" [ref=e128] [cursor=pointer]:
+                - /url: /#/pages/directBillBatchDetails
+                - generic: Direct Bill
+            - listitem [ref=e129]:
+              - link "Credit Card Reconciliation" [ref=e130] [cursor=pointer]:
+                - /url: /#/pages/reconciliation/RECONCILIATION
+                - generic: Credit Card Reconciliation
+            - listitem [ref=e131]:
+              - link "Payment Screen" [ref=e132] [cursor=pointer]:
+                - /url: /#/pages/paymentScreen
+                - generic: Payment Screen
+            - listitem [ref=e133]:
+              - link "Partial Payment" [ref=e134] [cursor=pointer]:
+                - /url: /#/pages/partialPayments
+                - generic: Partial Payment
+            - listitem [ref=e135]:
+              - link "Reports" [ref=e136] [cursor=pointer]:
+                - /url: /#/pages/accountingReportsGrid
+                - generic: Reports
+        - listitem [ref=e137]:
+          - link "Accounts Payable" [ref=e138] [cursor=pointer]:
+            - /url: "#"
+            - img [ref=e140]
+            - generic: Accounts Payable
+            - img [ref=e148]
+          - list:
+            - listitem [ref=e153]:
+              - link "Refunds" [ref=e154] [cursor=pointer]:
+                - /url: /#/pages/refunds
+                - generic: Refunds
+            - listitem [ref=e155]:
+              - link "Vendors" [ref=e156] [cursor=pointer]:
+                - /url: /#/pages/vendorMaintenance
+                - generic: Vendors
+            - listitem [ref=e157]:
+              - link "Invoice Data Entry" [ref=e158] [cursor=pointer]:
+                - /url: /#/pages/invoiceDataEntry
+                - generic: Invoice Data Entry
+            - listitem [ref=e159]:
+              - link "Check Printing" [ref=e160] [cursor=pointer]:
+                - /url: /#/pages/checkRegister
+                - generic: Check Printing
+            - listitem [ref=e161]:
+              - link "Check Register" [ref=e162] [cursor=pointer]:
+                - /url: /#/pages/checkRegisterPending
+                - generic: Check Register
+            - listitem [ref=e163]:
+              - link "Reconcile Bank" [ref=e164] [cursor=pointer]:
+                - /url: /#/pages/reconcileBank
+                - generic: Reconcile Bank
+        - listitem [ref=e165]:
+          - link "Bookkeeping" [ref=e166] [cursor=pointer]:
+            - /url: "#"
+            - img [ref=e168]
+            - generic: Bookkeeping
+            - img [ref=e176]
+          - list:
+            - listitem [ref=e181]:
+              - link "Accounts" [ref=e182] [cursor=pointer]:
+                - /url: /#/pages/accounts
+                - generic: Accounts
+            - listitem [ref=e183]:
+              - link "Journal Entry" [ref=e184] [cursor=pointer]:
+                - /url: /#/pages/journalEntry
+                - generic: Journal Entry
+            - listitem [ref=e185]:
+              - link "Reoccuring Journal" [ref=e186] [cursor=pointer]:
+                - /url: /#/pages/reoccuringJournal
+                - generic: Reoccuring Journal
+            - listitem [ref=e187]:
+              - link "Pending Adjust Accounts" [ref=e188] [cursor=pointer]:
+                - /url: /#/pages/pendingAdjustmentAccounts
+                - generic: Pending Adjust Accounts
+        - listitem [ref=e189]:
+          - link "Settings" [ref=e190] [cursor=pointer]:
+            - /url: "#"
+            - img [ref=e192]
+            - generic: Settings
+            - img [ref=e199]
+          - list:
+            - listitem [ref=e204]:
+              - link "Email Template" [ref=e205] [cursor=pointer]:
+                - /url: /#/pages/viewTemplate
+                - generic: Email Template
+            - listitem [ref=e206]:
+              - link "Email Template Mapping" [ref=e207] [cursor=pointer]:
+                - /url: /#/pages/emailTemplateMappingMaster
+                - generic: Email Template Mapping
+            - listitem [ref=e208]:
+              - link "Endorsements" [ref=e209] [cursor=pointer]:
+                - /url: /#/pages/endorsementMaster
+                - generic: Endorsements
+            - listitem [ref=e210]:
+              - link "Templates" [ref=e211] [cursor=pointer]:
+                - /url: /#/pages/pdfMaster
+                - generic: Templates
+            - listitem [ref=e212]:
+              - link "Screen Master" [ref=e213] [cursor=pointer]:
+                - /url: /#/pages/screenMaster
+                - generic: Screen Master
+            - listitem [ref=e214]:
+              - link "Role Access" [ref=e215] [cursor=pointer]:
+                - /url: /#/pages/roleAccess
+                - generic: Role Access
+            - listitem [ref=e216]:
+              - link "Rate Filings" [ref=e217] [cursor=pointer]:
+                - /url: /#/pages/algorithm
+                - generic: Rate Filings
+            - listitem [ref=e218]:
+              - link "Masters" [ref=e219] [cursor=pointer]:
+                - /url: /#/pages/dynamicTable
+                - generic: Masters
+            - listitem [ref=e220]:
+              - link "Label Details" [ref=e221] [cursor=pointer]:
+                - /url: /#/pages/labelMaster
+                - generic: Label Details
+            - listitem [ref=e222]:
+              - link "State Masters" [ref=e223] [cursor=pointer]:
+                - /url: /#/pages/stateLobMaster
+                - generic: State Masters
+            - listitem [ref=e224]:
+              - link "Tax Master" [ref=e225] [cursor=pointer]:
+                - /url: /#/pages/taxMaster
+                - generic: Tax Master
+            - listitem [ref=e226]:
+              - link "Bookkeeping Masters" [ref=e227] [cursor=pointer]:
+                - /url: /#/pages/dynamicTable/bookkeeping
+                - generic: Bookkeeping Masters
+            - listitem [ref=e228]:
+              - link "Underwriter Transition" [ref=e229] [cursor=pointer]:
+                - /url: /#/pages/employeeDetails
+                - generic: Underwriter Transition
+        - listitem [ref=e230]:
+          - generic "QA (0.80.3 / 0.80.3)" [ref=e231]:
+            - generic: QA (0.80.3 / 0.80.3)
+      - generic [ref=e237]:
+        - generic [ref=e239]:
+          - heading "WING014 - wings Te..." [level=6] [ref=e241]
+          - table [ref=e243]:
+            - rowgroup [ref=e244]:
+              - row "Status State LOB Underwriter Producer Stage Of Account A/R Balance" [ref=e245]:
+                - cell "Status" [ref=e246]
+                - cell "State" [ref=e247]
+                - cell "LOB" [ref=e248]
+                - cell "Underwriter" [ref=e249]
+                - cell "Producer" [ref=e250]
+                - cell "Stage Of Account" [ref=e251]
+                - cell "A/R Balance" [ref=e252]
+              - row "NEW IL RESTD SK HHL01-A  QUOTE SENT $0.00" [ref=e253]:
+                - cell "NEW" [ref=e254]
+                - cell "IL" [ref=e255]:
+                  - generic [ref=e256]: IL
+                - cell "RESTD" [ref=e257]:
+                  - generic [ref=e258]: RESTD
+                - cell "SK" [ref=e259]
+                - cell "HHL01-A " [ref=e260]:
+                  - text: HHL01-A
+                  - generic [ref=e261] [cursor=pointer]: 
+                - cell "QUOTE SENT" [ref=e262]
+                - cell "$0.00" [ref=e263]
+          - generic "Guidelines Alert" [ref=e265] [cursor=pointer]:  3
+          - button " Close" [ref=e268] [cursor=pointer]:
+            - generic [ref=e269]:  Close
+        - generic [ref=e270]:
+          - list [ref=e271]:
+            - listitem [ref=e272]:
+              - link "WING014" [ref=e273] [cursor=pointer]:
+                - /url: ""
+                - generic [ref=e274]: WING014
+            - listitem [ref=e275]:
+              - link "Summary" [ref=e276] [cursor=pointer]:
+                - /url: ""
+                - generic [ref=e277]: Summary
+            - listitem [ref=e278]:
+              - link "Notes" [ref=e279] [cursor=pointer]:
+                - /url: ""
+                - generic [ref=e280]: Notes
+              - generic [ref=e281]: "0"
+            - listitem [ref=e282]:
+              - link "Activities" [ref=e283] [cursor=pointer]:
+                - /url: ""
+                - generic [ref=e284]: Activities
+            - listitem [ref=e285]:
+              - link "Claims" [ref=e286] [cursor=pointer]:
+                - /url: ""
+                - generic [ref=e287]: Claims
+            - listitem [ref=e288]:
+              - link "Payment" [ref=e289] [cursor=pointer]:
+                - /url: ""
+                - generic [ref=e290]: Payment
+            - listitem [ref=e291]:
+              - link "Emails" [ref=e292] [cursor=pointer]:
+                - /url: ""
+                - generic [ref=e293]: Emails
+            - listitem [ref=e294]:
+              - link "Document" [ref=e295] [cursor=pointer]:
+                - /url: ""
+                - generic [ref=e296]: Document
+          - generic [ref=e300]:
+            - generic [ref=e301]:
+              - generic [ref=e302] [cursor=pointer]:
+                - img [ref=e305]
+                - generic [ref=e310]: Application
+              - generic [ref=e312] [cursor=pointer]:
+                - generic [ref=e314]: "2"
+                - generic [ref=e315]: Quote
+            - generic [ref=e319]:
+              - heading "Quote Details" [level=6] [ref=e320]
+              - separator [ref=e321]
+              - generic [ref=e323]:
+                - heading "Claim Expenses Inside the Limits / Loss and Expense Deductible" [level=6] [ref=e324]
+                - table [ref=e325]:
+                  - rowgroup [ref=e326]:
+                    - row "Limits Deductible" [ref=e327]:
+                      - cell "Limits" [ref=e328]
+                      - rowheader "Deductible" [ref=e329]
+                    - row " $ 1,000" [ref=e330]:
+                      - cell "" [ref=e331]:
+                        - generic [ref=e332]: 
+                      - rowheader "$ 1,000" [ref=e333]
+                  - row "$ 100,000 / $ 300,000 $ 508" [ref=e334]:
+                    - cell "$ 100,000 / $ 300,000" [ref=e335]
+                    - cell "$ 508" [ref=e336]:
+                      - generic [ref=e337]:
+                        - radio "$ 508" [ref=e338]
+                        - generic [ref=e339]: $ 508
+              - generic [ref=e342]:
+                - heading "Drag and drop endorsement to change the order" [level=6] [ref=e343]
+                - table [ref=e344]:
+                  - rowgroup [ref=e345]:
+                    - row "Sequence No Description Premium" [ref=e346]:
+                      - columnheader "Sequence No" [ref=e347]
+                      - columnheader "Description" [ref=e348]
+                      - columnheader "Premium" [ref=e349]
+                  - rowgroup
+                - generic [ref=e350]:
+                  - table [ref=e352]:
+                    - rowgroup [ref=e353]:
+                      - row "- IL7324 (07/21) Global Sanction Endorsement $0.00" [ref=e354]:
+                        - cell "-" [ref=e355]
+                        - cell "IL7324 (07/21) Global Sanction Endorsement" [ref=e356]
+                        - cell "$0.00" [ref=e357]
+                  - table [ref=e359]:
+                    - rowgroup [ref=e360]:
+                      - row "1 D43444 (03/17) Sellers Shield Deductible Waiver $0.00" [ref=e361]:
+                        - cell "1" [ref=e362]
+                        - cell "D43444 (03/17) Sellers Shield Deductible Waiver" [ref=e363]
+                        - cell "$0.00" [ref=e364]
+                  - table [ref=e366]:
+                    - rowgroup [ref=e367]:
+                      - row "2 D43300IL (05/13) Illinois Amendatory $0.00" [ref=e368]:
+                        - cell "2" [ref=e369]
+                        - cell "D43300IL (05/13) Illinois Amendatory" [ref=e370]
+                        - cell "$0.00" [ref=e371]
+                  - table [ref=e373]:
+                    - rowgroup [ref=e374]:
+                      - row "- HTRC001 (07/22) How To Report a Claim $0.00" [ref=e375]:
+                        - cell "-" [ref=e376]
+                        - cell "HTRC001 (07/22) How To Report a Claim" [ref=e377]
+                        - cell "$0.00" [ref=e378]
+                  - table [ref=e380]:
+                    - rowgroup [ref=e381]:
+                      - row "- D43100 (06/24) Real Estate Professional Errors & Omissions Insurance Policy $0.00" [ref=e382]:
+                        - cell "-" [ref=e383]
+                        - cell "D43100 (06/24) Real Estate Professional Errors & Omissions Insurance Policy" [ref=e384]
+                        - cell "$0.00" [ref=e385]
+                  - table [ref=e387]:
+                    - rowgroup [ref=e388]:
+                      - row "- RMS001 (10/25) Risk Management Services for Real Estate Professionals and Appraisers $0.00" [ref=e389]:
+                        - cell "-" [ref=e390]
+                        - cell "RMS001 (10/25) Risk Management Services for Real Estate Professionals and Appraisers" [ref=e391]
+                        - cell "$0.00" [ref=e392]
+              - generic [ref=e393]:
+                - generic [ref=e394]:
+                  - button " Re-Generate Sheets" [ref=e397] [cursor=pointer]:
+                    - generic [ref=e398]: 
+                    - generic [ref=e399]: Re-Generate Sheets
+                  - table [ref=e400]:
+                    - rowgroup [ref=e401]:
+                      - row "Quote Sheet   " [ref=e402]:
+                        - cell "Quote Sheet" [ref=e403]
+                        - cell "  " [ref=e404]:
+                          - button "" [ref=e405] [cursor=pointer]:
+                            - generic [ref=e406]: 
+                          - button "" [ref=e407] [cursor=pointer]:
+                            - generic [ref=e408]: 
+                          - button "" [ref=e409] [cursor=pointer]:
+                            - generic [ref=e410]: 
+                      - row "Rate Sheet  " [ref=e411]:
+                        - cell "Rate Sheet" [ref=e412]
+                        - cell " " [ref=e413]:
+                          - button "" [ref=e414] [cursor=pointer]:
+                            - generic [ref=e415]: 
+                          - button "" [ref=e416] [cursor=pointer]:
+                            - generic [ref=e417]: 
+                          - text: 
+                      - row "Combined Endorsement  " [ref=e418]:
+                        - cell "Combined Endorsement" [ref=e419]
+                        - cell " " [ref=e420]:
+                          - button "" [ref=e421] [cursor=pointer]:
+                            - generic [ref=e422]: 
+                          - button "" [ref=e423] [cursor=pointer]:
+                            - generic [ref=e424]: 
+                          - text: 
+                - table [ref=e426]:
+                  - rowgroup [ref=e427]:
+                    - row "Rated Date Quote Date Rate Sheet Quote Sheet Cyber Rate Cyber Quote EPLI Options" [ref=e428]:
+                      - columnheader "Rated Date" [ref=e429]
+                      - columnheader "Quote Date" [ref=e430]
+                      - columnheader "Rate Sheet" [ref=e431]
+                      - columnheader "Quote Sheet" [ref=e432]
+                      - columnheader "Cyber Rate" [ref=e433]
+                      - columnheader "Cyber Quote" [ref=e434]
+                      - columnheader "EPLI" [ref=e435]
+                      - columnheader "Options" [ref=e436]
+                  - rowgroup [ref=e437]:
+                    - row "01/06/2026 01/06/2026 -   - - - " [ref=e438]:
+                      - cell "01/06/2026" [ref=e439]
+                      - cell "01/06/2026" [ref=e440]
+                      - cell "-" [ref=e441]
+                      - cell " " [ref=e442]:
+                        - generic [ref=e443]:
+                          - button "" [ref=e444] [cursor=pointer]:
+                            - generic [ref=e445]: 
+                          - button "" [ref=e446] [cursor=pointer]:
+                            - generic [ref=e447]: 
+                      - cell "-" [ref=e448]
+                      - cell "-" [ref=e449]
+                      - cell "-" [ref=e450]
+                      - cell "" [ref=e451]:
+                        - button "" [ref=e452] [cursor=pointer]:
+                          - generic [ref=e453]: 
+              - generic [ref=e456]:
+                - generic [ref=e457]: Payment options
+                - combobox [ref=e458]:
+                  - option "None" [selected]
+                  - option "Finance Option" [disabled]
+              - generic:
+                - generic:
+                  - table:
+                    - rowgroup
+              - list
+              - generic [ref=e461] [cursor=pointer]:
+                - generic [ref=e462]: 
+                - text: Rating Tables
+                - img [ref=e464]
+              - generic [ref=e471]:
+                - button "Proceed" [ref=e472] [cursor=pointer]:
+                  - generic [ref=e473]: Proceed
+                - button "Save" [ref=e474] [cursor=pointer]:
+                  - generic [ref=e475]: Save
+                - button "prev" [ref=e476] [cursor=pointer]:
+                  - generic [ref=e477]: prev
+  - generic [ref=e481]:
+    - generic [ref=e483]:
+      - heading "Quote Date" [level=6] [ref=e485]
+      - button "Close" [ref=e487] [cursor=pointer]
+    - generic [ref=e488]:
+      - generic [ref=e491]:
+        - generic [ref=e492]: Quote Expiration date
+        - textbox [active] [ref=e494]:
+          - /placeholder: MM/DD/YYYY
+          - text: 2026-01-06
+      - generic [ref=e497]:  Quote date exceeds effective date. Please enter the quote expiration date.
+    - paragraph [ref=e499]:
+      - button "Cancel" [ref=e500] [cursor=pointer]
+      - button "Save" [ref=e501] [cursor=pointer]
+```

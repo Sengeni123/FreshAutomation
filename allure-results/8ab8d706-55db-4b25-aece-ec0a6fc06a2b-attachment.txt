@@ -1,0 +1,36 @@
+ FAILED ROW 48 | RiskId: undefined page.waitForTimeout: Test timeout of 600000ms exceeded.
+    at C:\FreshAutomation\tests\RESTDTaxState.spec.js:80:24 {
+  name: 'Error',
+  Symbol(step): {
+    location: {
+      file: 'C:\\FreshAutomation\\tests\\RESTDTaxState.spec.js',
+      line: 80,
+      column: 24
+    },
+    category: 'pw:api',
+    title: 'Wait for timeout',
+    apiName: 'page.waitForTimeout',
+    params: { waitTimeout: 3000 },
+    group: undefined,
+    stepId: 'pw:api@519',
+    boxedStack: undefined,
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [TestInfoImpl],
+      _stepId: 'pw:api@519',
+      _title: 'Wait for timeout',
+      _parentStep: undefined,
+      skip: [Function (anonymous)]
+    },
+    complete: [Function: complete],
+    endWallTime: 1768203413314,
+    error: {
+      message: 'Error: page.waitForTimeout: Test timeout of 600000ms exceeded.',
+      stack: 'Error: page.waitForTimeout: Test timeout of 600000ms exceeded.\n' +
+        '    at C:\\FreshAutomation\\tests\\RESTDTaxState.spec.js:80:24',
+      cause: undefined
+    }
+  }
+}

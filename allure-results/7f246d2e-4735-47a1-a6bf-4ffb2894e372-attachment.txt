@@ -1,0 +1,47 @@
+:x: FAILED ROW 1 | RiskId: undefined locator.click: Target page, context or browser has been closed
+Call log:
+  - waiting for getByRole('button', { name: 'Save  & Issue' })
+
+    at C:\FreshAutomation\tests\RESTDALLLOB.spec.js:110:65 {
+  Symbol(step): {
+    location: {
+      file: 'C:\\FreshAutomation\\tests\\RESTDALLLOB.spec.js',
+      line: 110,
+      column: 65
+    },
+    category: 'pw:api',
+    title: "Click getByRole('button', { name: 'Save  & Issue' })",
+    apiName: 'locator.click',
+    params: {
+      selector: 'internal:role=button[name="Save  & Issue"i]',
+      strict: true,
+      timeout: 0
+    },
+    group: undefined,
+    stepId: 'pw:api@111',
+    boxedStack: undefined,
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [TestInfoImpl],
+      _stepId: 'pw:api@111',
+      _title: "Click getByRole('button', { name: 'Save  & Issue' })",
+      _parentStep: undefined,
+      skip: [Function (anonymous)]
+    },
+    complete: [Function: complete],
+    endWallTime: 1767939359169,
+    error: {
+      message: 'Error: locator.click: Target page, context or browser has been closed\n' +
+        'Call log:\n' +
+        "\x1B[2m  - waiting for getByRole('button', { name: 'Save  & Issue' })\x1B[22m\n",
+      stack: 'Error: locator.click: Target page, context or browser has been closed\n' +
+        'Call log:\n' +
+        "\x1B[2m  - waiting for getByRole('button', { name: 'Save  & Issue' })\x1B[22m\n" +
+        '\n' +
+        '    at C:\\FreshAutomation\\tests\\RESTDALLLOB.spec.js:110:65',
+      cause: undefined
+    }
+  }
+}

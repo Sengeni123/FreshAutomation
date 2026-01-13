@@ -1,0 +1,271 @@
+:x: FAILED ROW 4 | RiskId: undefined locator.innerText: Error: strict mode violation: locator('//ngx-payment-tab//tr[2]/td[9]') resolved to 2 elements:
+    1) <td _ngcontent-uvc-c160="" nbpopovertrigger="hint" nbpopoverplacement="top">…</td> aka getByRole('cell', { name: '$0.00' }).nth(5)
+    2) <td _ngcontent-uvc-c160="">$0.00 </td> aka getByText('$0.00', { exact: true }).nth(4)
+
+Call log:
+  - waiting for locator('//ngx-payment-tab//tr[2]/td[9]')
+
+    at C:\FreshAutomation\tests\RESTDALLLOB.spec.js:95:80 {
+  Symbol(step): {
+    location: {
+      file: 'C:\\FreshAutomation\\tests\\RESTDALLLOB.spec.js',
+      line: 95,
+      column: 80
+    },
+    category: 'pw:api',
+    title: "Get inner text locator('//ngx-payment-tab//tr[2]/td[9]')",
+    apiName: 'locator.innerText',
+    params: {
+      selector: '//ngx-payment-tab//tr[2]/td[9]',
+      strict: true,
+      timeout: 0
+    },
+    group: 'getter',
+    stepId: 'pw:api@102',
+    boxedStack: undefined,
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [TestInfoImpl],
+      _stepId: 'pw:api@102',
+      _title: "Get inner text locator('//ngx-payment-tab//tr[2]/td[9]')",
+      _parentStep: undefined,
+      skip: [Function (anonymous)]
+    },
+    complete: [Function: complete],
+    endWallTime: 1767956513818,
+    error: {
+      message: "Error: locator.innerText: Error: strict mode violation: locator('//ngx-payment-tab//tr[2]/td[9]') resolved to 2 elements:\n" +
+        `    1) <td _ngcontent-uvc-c160="" nbpopovertrigger="hint" nbpopoverplacement="top">…</td> aka getByRole('cell', { name: '$0.00' }).nth(5)\n` +
+        `    2) <td _ngcontent-uvc-c160="">$0.00 </td> aka getByText('$0.00', { exact: true }).nth(4)\n` +
+        '\n' +
+        'Call log:\n' +
+        "\x1B[2m  - waiting for locator('//ngx-payment-tab//tr[2]/td[9]')\x1B[22m\n",
+      stack: "Error: locator.innerText: Error: strict mode violation: locator('//ngx-payment-tab//tr[2]/td[9]') resolved to 2 elements:\n" +
+        `    1) <td _ngcontent-uvc-c160="" nbpopovertrigger="hint" nbpopoverplacement="top">…</td> aka getByRole('cell', { name: '$0.00' }).nth(5)\n` +
+        `    2) <td _ngcontent-uvc-c160="">$0.00 </td> aka getByText('$0.00', { exact: true }).nth(4)\n` +
+        '\n' +
+        'Call log:\n' +
+        "\x1B[2m  - waiting for locator('//ngx-payment-tab//tr[2]/td[9]')\x1B[22m\n" +
+        '\n' +
+        '    at C:\\FreshAutomation\\tests\\RESTDALLLOB.spec.js:95:80',
+      cause: undefined
+    }
+  }
+}
+:x: FAILED ROW 5 | RiskId: undefined locator.innerText: Error: strict mode violation: locator('//ngx-payment-tab//tr[2]/td[9]') resolved to 2 elements:
+    1) <td _ngcontent-uvc-c160="">…</td> aka getByRole('cell', { name: '$0.00', exact: true }).nth(4)
+    2) <td _ngcontent-uvc-c160="">$2,642.16</td> aka locator('nb-tab:nth-child(5) > nb-card > nb-card-body > .row > .table > tbody > .bold > td:nth-child(9)')
+
+Call log:
+  - waiting for locator('//ngx-payment-tab//tr[2]/td[9]')
+
+    at C:\FreshAutomation\tests\RESTDALLLOB.spec.js:95:80 {
+  Symbol(step): {
+    location: {
+      file: 'C:\\FreshAutomation\\tests\\RESTDALLLOB.spec.js',
+      line: 95,
+      column: 80
+    },
+    category: 'pw:api',
+    title: "Get inner text locator('//ngx-payment-tab//tr[2]/td[9]')",
+    apiName: 'locator.innerText',
+    params: {
+      selector: '//ngx-payment-tab//tr[2]/td[9]',
+      strict: true,
+      timeout: 0
+    },
+    group: 'getter',
+    stepId: 'pw:api@167',
+    boxedStack: undefined,
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [TestInfoImpl],
+      _stepId: 'pw:api@167',
+      _title: "Get inner text locator('//ngx-payment-tab//tr[2]/td[9]')",
+      _parentStep: undefined,
+      skip: [Function (anonymous)]
+    },
+    complete: [Function: complete],
+    endWallTime: 1767956592585,
+    error: {
+      message: "Error: locator.innerText: Error: strict mode violation: locator('//ngx-payment-tab//tr[2]/td[9]') resolved to 2 elements:\n" +
+        `    1) <td _ngcontent-uvc-c160="">…</td> aka getByRole('cell', { name: '$0.00', exact: true }).nth(4)\n` +
+        `    2) <td _ngcontent-uvc-c160="">$2,642.16</td> aka locator('nb-tab:nth-child(5) > nb-card > nb-card-body > .row > .table > tbody > .bold > td:nth-child(9)')\n` +
+        '\n' +
+        'Call log:\n' +
+        "\x1B[2m  - waiting for locator('//ngx-payment-tab//tr[2]/td[9]')\x1B[22m\n",
+      stack: "Error: locator.innerText: Error: strict mode violation: locator('//ngx-payment-tab//tr[2]/td[9]') resolved to 2 elements:\n" +
+        `    1) <td _ngcontent-uvc-c160="">…</td> aka getByRole('cell', { name: '$0.00', exact: true }).nth(4)\n` +
+        `    2) <td _ngcontent-uvc-c160="">$2,642.16</td> aka locator('nb-tab:nth-child(5) > nb-card > nb-card-body > .row > .table > tbody > .bold > td:nth-child(9)')\n` +
+        '\n' +
+        'Call log:\n' +
+        "\x1B[2m  - waiting for locator('//ngx-payment-tab//tr[2]/td[9]')\x1B[22m\n" +
+        '\n' +
+        '    at C:\\FreshAutomation\\tests\\RESTDALLLOB.spec.js:95:80',
+      cause: undefined
+    }
+  }
+}
+:x: FAILED ROW 6 | RiskId: undefined locator.innerText: Error: strict mode violation: locator('//ngx-payment-tab//tr[2]/td[9]') resolved to 2 elements:
+    1) <td _ngcontent-uvc-c160="">…</td> aka getByRole('cell', { name: '$0.00', exact: true }).nth(4)
+    2) <td _ngcontent-uvc-c160="">$2,535.84</td> aka locator('nb-tab:nth-child(5) > nb-card > nb-card-body > .row > .table > tbody > .bold > td:nth-child(9)')
+
+Call log:
+  - waiting for locator('//ngx-payment-tab//tr[2]/td[9]')
+
+    at C:\FreshAutomation\tests\RESTDALLLOB.spec.js:95:80 {
+  Symbol(step): {
+    location: {
+      file: 'C:\\FreshAutomation\\tests\\RESTDALLLOB.spec.js',
+      line: 95,
+      column: 80
+    },
+    category: 'pw:api',
+    title: "Get inner text locator('//ngx-payment-tab//tr[2]/td[9]')",
+    apiName: 'locator.innerText',
+    params: {
+      selector: '//ngx-payment-tab//tr[2]/td[9]',
+      strict: true,
+      timeout: 0
+    },
+    group: 'getter',
+    stepId: 'pw:api@232',
+    boxedStack: undefined,
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [TestInfoImpl],
+      _stepId: 'pw:api@232',
+      _title: "Get inner text locator('//ngx-payment-tab//tr[2]/td[9]')",
+      _parentStep: undefined,
+      skip: [Function (anonymous)]
+    },
+    complete: [Function: complete],
+    endWallTime: 1767956667330,
+    error: {
+      message: "Error: locator.innerText: Error: strict mode violation: locator('//ngx-payment-tab//tr[2]/td[9]') resolved to 2 elements:\n" +
+        `    1) <td _ngcontent-uvc-c160="">…</td> aka getByRole('cell', { name: '$0.00', exact: true }).nth(4)\n` +
+        `    2) <td _ngcontent-uvc-c160="">$2,535.84</td> aka locator('nb-tab:nth-child(5) > nb-card > nb-card-body > .row > .table > tbody > .bold > td:nth-child(9)')\n` +
+        '\n' +
+        'Call log:\n' +
+        "\x1B[2m  - waiting for locator('//ngx-payment-tab//tr[2]/td[9]')\x1B[22m\n",
+      stack: "Error: locator.innerText: Error: strict mode violation: locator('//ngx-payment-tab//tr[2]/td[9]') resolved to 2 elements:\n" +
+        `    1) <td _ngcontent-uvc-c160="">…</td> aka getByRole('cell', { name: '$0.00', exact: true }).nth(4)\n` +
+        `    2) <td _ngcontent-uvc-c160="">$2,535.84</td> aka locator('nb-tab:nth-child(5) > nb-card > nb-card-body > .row > .table > tbody > .bold > td:nth-child(9)')\n` +
+        '\n' +
+        'Call log:\n' +
+        "\x1B[2m  - waiting for locator('//ngx-payment-tab//tr[2]/td[9]')\x1B[22m\n" +
+        '\n' +
+        '    at C:\\FreshAutomation\\tests\\RESTDALLLOB.spec.js:95:80',
+      cause: undefined
+    }
+  }
+}
+:x: FAILED ROW 7 | RiskId: undefined locator.innerText: Error: strict mode violation: locator('//ngx-payment-tab//tr[2]/td[9]') resolved to 2 elements:
+    1) <td _ngcontent-uvc-c160="">…</td> aka getByRole('cell', { name: '$0.00', exact: true }).nth(4)
+    2) <td _ngcontent-uvc-c160="">$2,447.39</td> aka locator('nb-tab:nth-child(5) > nb-card > nb-card-body > .row > .table > tbody > .bold > td:nth-child(9)')
+
+Call log:
+  - waiting for locator('//ngx-payment-tab//tr[2]/td[9]')
+
+    at C:\FreshAutomation\tests\RESTDALLLOB.spec.js:95:80 {
+  Symbol(step): {
+    location: {
+      file: 'C:\\FreshAutomation\\tests\\RESTDALLLOB.spec.js',
+      line: 95,
+      column: 80
+    },
+    category: 'pw:api',
+    title: "Get inner text locator('//ngx-payment-tab//tr[2]/td[9]')",
+    apiName: 'locator.innerText',
+    params: {
+      selector: '//ngx-payment-tab//tr[2]/td[9]',
+      strict: true,
+      timeout: 0
+    },
+    group: 'getter',
+    stepId: 'pw:api@297',
+    boxedStack: undefined,
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [TestInfoImpl],
+      _stepId: 'pw:api@297',
+      _title: "Get inner text locator('//ngx-payment-tab//tr[2]/td[9]')",
+      _parentStep: undefined,
+      skip: [Function (anonymous)]
+    },
+    complete: [Function: complete],
+    endWallTime: 1767956741598,
+    error: {
+      message: "Error: locator.innerText: Error: strict mode violation: locator('//ngx-payment-tab//tr[2]/td[9]') resolved to 2 elements:\n" +
+        `    1) <td _ngcontent-uvc-c160="">…</td> aka getByRole('cell', { name: '$0.00', exact: true }).nth(4)\n` +
+        `    2) <td _ngcontent-uvc-c160="">$2,447.39</td> aka locator('nb-tab:nth-child(5) > nb-card > nb-card-body > .row > .table > tbody > .bold > td:nth-child(9)')\n` +
+        '\n' +
+        'Call log:\n' +
+        "\x1B[2m  - waiting for locator('//ngx-payment-tab//tr[2]/td[9]')\x1B[22m\n",
+      stack: "Error: locator.innerText: Error: strict mode violation: locator('//ngx-payment-tab//tr[2]/td[9]') resolved to 2 elements:\n" +
+        `    1) <td _ngcontent-uvc-c160="">…</td> aka getByRole('cell', { name: '$0.00', exact: true }).nth(4)\n` +
+        `    2) <td _ngcontent-uvc-c160="">$2,447.39</td> aka locator('nb-tab:nth-child(5) > nb-card > nb-card-body > .row > .table > tbody > .bold > td:nth-child(9)')\n` +
+        '\n' +
+        'Call log:\n' +
+        "\x1B[2m  - waiting for locator('//ngx-payment-tab//tr[2]/td[9]')\x1B[22m\n" +
+        '\n' +
+        '    at C:\\FreshAutomation\\tests\\RESTDALLLOB.spec.js:95:80',
+      cause: undefined
+    }
+  }
+}
+:x: FAILED ROW 8 | RiskId: undefined locator.click: Target page, context or browser has been closed
+Call log:
+  - waiting for getByText('Application Details')
+
+    at C:\FreshAutomation\tests\RESTDALLLOB.spec.js:44:51 {
+  Symbol(step): {
+    location: {
+      file: 'C:\\FreshAutomation\\tests\\RESTDALLLOB.spec.js',
+      line: 44,
+      column: 51
+    },
+    category: 'pw:api',
+    title: "Click getByText('Application Details')",
+    apiName: 'locator.click',
+    params: {
+      selector: 'internal:text="Application Details"i',
+      strict: true,
+      timeout: 0
+    },
+    group: undefined,
+    stepId: 'pw:api@321',
+    boxedStack: undefined,
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [TestInfoImpl],
+      _stepId: 'pw:api@321',
+      _title: "Click getByText('Application Details')",
+      _parentStep: undefined,
+      skip: [Function (anonymous)]
+    },
+    complete: [Function: complete],
+    endWallTime: 1767956754958,
+    error: {
+      message: 'Error: locator.click: Target page, context or browser has been closed\n' +
+        'Call log:\n' +
+        "\x1B[2m  - waiting for getByText('Application Details')\x1B[22m\n",
+      stack: 'Error: locator.click: Target page, context or browser has been closed\n' +
+        'Call log:\n' +
+        "\x1B[2m  - waiting for getByText('Application Details')\x1B[22m\n" +
+        '\n' +
+        '    at C:\\FreshAutomation\\tests\\RESTDALLLOB.spec.js:44:51',
+      cause: undefined
+    }
+  }
+}

@@ -1,0 +1,45 @@
+ FAILED ROW 43 | RiskId: undefined ReferenceError: locations is not defined
+    at C:\FreshAutomation\tests\RESTDTaxState.spec.js:34:13
+    at C:\FreshAutomation\node_modules\playwright\lib\worker\workerMain.js:322:9
+    at C:\FreshAutomation\node_modules\playwright\lib\worker\testInfo.js:311:11
+    at TimeoutManager.withRunnable (C:\FreshAutomation\node_modules\playwright\lib\worker\timeoutManager.js:67:14)
+    at TestInfoImpl._runWithTimeout (C:\FreshAutomation\node_modules\playwright\lib\worker\testInfo.js:309:7)
+    at C:\FreshAutomation\node_modules\playwright\lib\worker\workerMain.js:320:7
+    at WorkerMain._runTest (C:\FreshAutomation\node_modules\playwright\lib\worker\workerMain.js:295:5)
+    at WorkerMain.runTestGroup (C:\FreshAutomation\node_modules\playwright\lib\worker\workerMain.js:199:11)
+    at process.<anonymous> (C:\FreshAutomation\node_modules\playwright\lib\common\process.js:65:22)
+ FAILED ROW 44 | RiskId: undefined page.waitForLoadState: Target page, context or browser has been closed
+    at C:\FreshAutomation\tests\RESTDTaxState.spec.js:21:24 {
+  Symbol(step): {
+    location: {
+      file: 'C:\\FreshAutomation\\tests\\RESTDTaxState.spec.js',
+      line: 21,
+      column: 24
+    },
+    category: 'pw:api',
+    title: 'Wait for load state "networkidle"',
+    apiName: 'page.waitForLoadState',
+    params: { info: [Object] },
+    group: undefined,
+    stepId: 'pw:api@53',
+    boxedStack: undefined,
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [TestInfoImpl],
+      _stepId: 'pw:api@53',
+      _title: 'Wait for load state "networkidle"',
+      _parentStep: undefined,
+      skip: [Function (anonymous)]
+    },
+    complete: [Function: complete],
+    endWallTime: 1768201456139,
+    error: {
+      message: 'Error: page.waitForLoadState: Target page, context or browser has been closed',
+      stack: 'Error: page.waitForLoadState: Target page, context or browser has been closed\n' +
+        '    at C:\\FreshAutomation\\tests\\RESTDTaxState.spec.js:21:24',
+      cause: undefined
+    }
+  }
+}

@@ -1,0 +1,35 @@
+:x: FAILED ROW 43 | RiskId: undefined page.waitForTimeout: Target page, context or browser has been closed
+    at C:\FreshAutomation\tests\RESTDALLLOB.spec.js:40:18 {
+  Symbol(step): {
+    location: {
+      file: 'C:\\FreshAutomation\\tests\\RESTDALLLOB.spec.js',
+      line: 40,
+      column: 18
+    },
+    category: 'pw:api',
+    title: 'Wait for timeout',
+    apiName: 'page.waitForTimeout',
+    params: { waitTimeout: 3000 },
+    group: undefined,
+    stepId: 'pw:api@57',
+    boxedStack: undefined,
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [TestInfoImpl],
+      _stepId: 'pw:api@57',
+      _title: 'Wait for timeout',
+      _parentStep: undefined,
+      skip: [Function (anonymous)]
+    },
+    complete: [Function: complete],
+    endWallTime: 1767939167859,
+    error: {
+      message: 'Error: page.waitForTimeout: Target page, context or browser has been closed',
+      stack: 'Error: page.waitForTimeout: Target page, context or browser has been closed\n' +
+        '    at C:\\FreshAutomation\\tests\\RESTDALLLOB.spec.js:40:18',
+      cause: undefined
+    }
+  }
+}

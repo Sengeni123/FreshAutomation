@@ -1,0 +1,57 @@
+:x: FAILED ROW 1 | RiskId: undefined ReferenceError: q is not defined
+    at C:\FreshAutomation\tests\RESTDALLLOB.spec.js:141:44
+    at C:\FreshAutomation\node_modules\playwright\lib\worker\workerMain.js:322:9
+    at C:\FreshAutomation\node_modules\playwright\lib\worker\testInfo.js:311:11
+    at TimeoutManager.withRunnable (C:\FreshAutomation\node_modules\playwright\lib\worker\timeoutManager.js:67:14)
+    at TestInfoImpl._runWithTimeout (C:\FreshAutomation\node_modules\playwright\lib\worker\testInfo.js:309:7)
+    at C:\FreshAutomation\node_modules\playwright\lib\worker\workerMain.js:320:7
+    at WorkerMain._runTest (C:\FreshAutomation\node_modules\playwright\lib\worker\workerMain.js:295:5)
+    at WorkerMain.runTestGroup (C:\FreshAutomation\node_modules\playwright\lib\worker\workerMain.js:199:11)
+    at process.<anonymous> (C:\FreshAutomation\node_modules\playwright\lib\common\process.js:65:22)
+:x: FAILED ROW 2 | RiskId: undefined locator.click: Target page, context or browser has been closed
+Call log:
+  - waiting for locator('//tbody/tr[1]/td[2]/button[3]')
+
+    at C:\FreshAutomation\tests\RESTDALLLOB.spec.js:73:59 {
+  Symbol(step): {
+    location: {
+      file: 'C:\\FreshAutomation\\tests\\RESTDALLLOB.spec.js',
+      line: 73,
+      column: 59
+    },
+    category: 'pw:api',
+    title: "Click locator('//tbody/tr[1]/td[2]/button[3]')",
+    apiName: 'locator.click',
+    params: {
+      selector: '//tbody/tr[1]/td[2]/button[3]',
+      strict: true,
+      timeout: 0
+    },
+    group: undefined,
+    stepId: 'pw:api@190',
+    boxedStack: undefined,
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [TestInfoImpl],
+      _stepId: 'pw:api@190',
+      _title: "Click locator('//tbody/tr[1]/td[2]/button[3]')",
+      _parentStep: undefined,
+      skip: [Function (anonymous)]
+    },
+    complete: [Function: complete],
+    endWallTime: 1767939980524,
+    error: {
+      message: 'Error: locator.click: Target page, context or browser has been closed\n' +
+        'Call log:\n' +
+        "\x1B[2m  - waiting for locator('//tbody/tr[1]/td[2]/button[3]')\x1B[22m\n",
+      stack: 'Error: locator.click: Target page, context or browser has been closed\n' +
+        'Call log:\n' +
+        "\x1B[2m  - waiting for locator('//tbody/tr[1]/td[2]/button[3]')\x1B[22m\n" +
+        '\n' +
+        '    at C:\\FreshAutomation\\tests\\RESTDALLLOB.spec.js:73:59',
+      cause: undefined
+    }
+  }
+}

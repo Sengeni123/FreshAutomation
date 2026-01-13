@@ -1,0 +1,47 @@
+ FAILED ROW 48 | RiskId: undefined locator.click: Target page, context or browser has been closed
+Call log:
+  - waiting for getByRole('button', { name: 'Yes' })
+
+    at C:\FreshAutomation\tests\NCRESTD.spec.js:152:61 {
+  Symbol(step): {
+    location: {
+      file: 'C:\\FreshAutomation\\tests\\NCRESTD.spec.js',
+      line: 152,
+      column: 61
+    },
+    category: 'pw:api',
+    title: "Click getByRole('button', { name: 'Yes' })",
+    apiName: 'locator.click',
+    params: {
+      selector: 'internal:role=button[name="Yes"i]',
+      strict: true,
+      timeout: 0
+    },
+    group: undefined,
+    stepId: 'pw:api@143',
+    boxedStack: undefined,
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [TestInfoImpl],
+      _stepId: 'pw:api@143',
+      _title: "Click getByRole('button', { name: 'Yes' })",
+      _parentStep: undefined,
+      skip: [Function (anonymous)]
+    },
+    complete: [Function: complete],
+    endWallTime: 1768198594056,
+    error: {
+      message: 'Error: locator.click: Target page, context or browser has been closed\n' +
+        'Call log:\n' +
+        "\x1B[2m  - waiting for getByRole('button', { name: 'Yes' })\x1B[22m\n",
+      stack: 'Error: locator.click: Target page, context or browser has been closed\n' +
+        'Call log:\n' +
+        "\x1B[2m  - waiting for getByRole('button', { name: 'Yes' })\x1B[22m\n" +
+        '\n' +
+        '    at C:\\FreshAutomation\\tests\\NCRESTD.spec.js:152:61',
+      cause: undefined
+    }
+  }
+}
