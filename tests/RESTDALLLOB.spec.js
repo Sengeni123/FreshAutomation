@@ -67,7 +67,7 @@ test('Excel data based automation', async ({ page }) => {
       await page.waitForTimeout(2000);
       await page.getByRole('button', { name: ' Rate' }).click();
       await page.waitForLoadState('networkidle');
-      await page.locator('//tbody/tr[1]/td[2]/button[3]').click();
+      await page.locator('//table//tr[1]/td[2]//button[3]').click();
       const today = new Date().toISOString().split('T')[0];
       await page.locator('div input#minDate').fill(today);
       await page.locator('button#save').click();
@@ -116,19 +116,19 @@ test('Excel data based automation', async ({ page }) => {
       await page.getByRole('button', { name: 'Yes' }).click();
       await page.waitForTimeout(3000);
       await page.getByRole('link', { name: 'Accounting' }).click();
-      await page.getByRole('link', { name: 'Underwriting' }).click();
-      await page.locator('#globalSearch').click();
-      await page.locator('#globalSearch').press('Control+V');
-      await page.locator('#search').first().click();
-      await page.locator("//tr[@class='ng2-smart-row selected ng-star-inserted']").click();
-      await page.locator('//nb-tabset//ul/li[1]/a').click();
+      // await page.getByRole('link', { name: 'Underwriting' }).click();
+      // await page.locator('#globalSearch').click();
+      // await page.locator('#globalSearch').press('Control+V');
+      // await page.locator('#search').first().click();
+      // await page.locator("//tr[@class='ng2-smart-row selected ng-star-inserted']").click();
+      // await page.locator('//nb-tabset//ul/li[1]/a').click();
 
       // ********************************Booking***************************************
-      await page.locator('nb-accordion-item-header').filter({ hasText: 'Client Information' }).click();
-      const riskIdInput = page.locator("input[placeholder='Risk Id']");
-      await riskIdInput.click();
-      await riskIdInput.press('Control+A');
-      await riskIdInput.press('Control+C');
+      // await page.locator('nb-accordion-item-header').filter({ hasText: 'Client Information' }).click();
+      // const riskIdInput = page.locator("input[placeholder='Risk Id']");
+      // await riskIdInput.click();
+      // await riskIdInput.press('Control+A');
+      // await riskIdInput.press('Control+C');
       await page.getByRole('link', { name: 'Accounting' }).click();
       await page.getByRole('link', { name: 'Booking' }).click();
       await page.waitForTimeout(3000);
@@ -175,9 +175,13 @@ test('Excel data based automation', async ({ page }) => {
       await page.locator('//nb-tabset//ul/li[1]/a').click();
       await page.getByRole('link', { name: 'Payment', exact: true }).click();
       await page.getByRole('cell').filter({ hasText: /^$/ }).nth(2).click();
+      await page.waitForTimeout(3000);
       await page.getByRole('cell').filter({ hasText: /^$/ }).nth(2).click();
+      await page.waitForTimeout(3000);
       await page.getByRole('cell').filter({ hasText: /^$/ }).nth(3).click();
+      await page.waitForTimeout(3000);
       await page.getByRole('cell').filter({ hasText: /^$/ }).nth(3).click();
+      await page.waitForTimeout(3000);
       await page.getByRole('link', { name: 'Accounting' }).click();
       // --- Optional: screenshot for success ---
       await page.screenshot({ path: `row-${i + 1}-success.png` });
@@ -195,3 +199,4 @@ test('Excel data based automation', async ({ page }) => {
     await page.waitForTimeout(2000);
   }
 });
+

@@ -1,3 +1,0 @@
-Starting row 2 RiskId: undefined
-{ row: 2, RiskId: undefined, Status: 'SUCCESS' }
-Starting row 3 RiskId: undefined

@@ -17,12 +17,13 @@ export default defineConfig({
   ],
 
   use: {
-    headless: false,
+    
     slowMo: 300,
     viewport: null,
+    headless: false,
 
-    screenshot: 'only-on-failure',
-    video: 'retain-on-failure',
+    screenshot: 'on',
+    video: 'on',
     trace: 'on'
   },
 
